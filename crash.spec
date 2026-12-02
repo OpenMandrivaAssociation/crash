@@ -6,11 +6,11 @@
 Summary: Kernel crash and live system analysis utility
 Name: crash
 Version:	7.2.7
-Release:	1
+Release:	2
 License: GPLv3
 Group: System/Configuration/Hardware
 Source0: http://people.redhat.com/anderson/crash-%{version}.tar.gz
-URL: https://people.redhat.com/anderson
+URL: https://crash-utility.github.io
 ExclusiveOS: Linux
 BuildRequires:	make
 BuildRequires: ncurses-devel zlib-devel bison flex
